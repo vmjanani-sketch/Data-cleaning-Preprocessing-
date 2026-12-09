@@ -1,0 +1,301 @@
+Order ID,Customer Name,Age,City,Category,Quantity,Unit Price,Payment Method,Order Date,Rating,Total Revenue
+ORD1163,Customer 164,62,trichy,electronics,2,2661.5,CASH,2025-10-21,4,5323
+ORD1237,Customer 238,22,coimbatore,electronics,5,2854,UPI,2025-05-09,5,14270
+ORD1168,Customer 169,20,salem,electronics,7,1080,CASH,2025-11-24,3,7560
+ORD1050,Customer 51,25,chennai,clothing,5,1056,UPI,2025-09-13,5,5280
+ORD1119,Customer 120,64,coimbatore,electronics,3,4455,NET BANKING,2025-07-26,3,13365
+ORD1192,Customer 193,26,chennai,clothing,8,1185,CASH,2025-08-30,4,9480
+ORD1066,Customer 67,60,chennai,electronics,5,2259,UPI,2025-02-26,3,11295
+ORD1260,Customer 261,34,salem,grocery,2,1646,NET BANKING,2025-09-03,3,3292
+ORD1099,Customer 100,59,trichy,electronics,1,4347,CREDIT CARD,2025-04-05,3,4347
+ORD1048,Customer 49,48,coimbatore,clothing,5,2661.5,UPI,2025-04-09,2,13307.5
+ORD1159,Customer 160,50,chennai,clothing,4,1415,NET BANKING,2025-04-07,2,5660
+ORD1145,Customer 146,53,trichy,grocery,6,1589,UPI,2025-08-20,3,9534
+ORD1053,Customer 54,29,coimbatore,books,1,2232,CREDIT CARD,2025-01-29,1,2232
+ORD1115,Customer 116,25,salem,books,3,1861,NET BANKING,2025-02-09,2,5583
+ORD1141,Customer 142,29,madurai,books,9,4346,CASH,2025-03-24,1,39114
+ORD1191,Customer 192,54,madurai,books,8,4389,CASH,2025-01-01,1,35112
+ORD1030,Customer 31,59,coimbatore,grocery,6,2494,CASH,2025-08-26,2,14964
+ORD1047,Customer 48,20,chennai,books,4,1116,CREDIT CARD,2025-06-13,4,4464
+ORD1296,Customer 297,55,chennai,grocery,5,2091,CASH,2025-01-21,4,10455
+ORD1287,Customer 288,36,trichy,books,7,3072,UPI,2025-10-16,1,21504
+ORD1280,Customer 281,58,madurai,clothing,6,4387,NET BANKING,2025-11-05,3,26322
+ORD1155,Customer 156,18,trichy,electronics,8,979,UPI,2025-10-04,2,7832
+ORD1062,Customer 63,25,coimbatore,clothing,4,16460,CREDIT CARD,2025-03-30,2,65840
+ORD1060,Customer 61,64,coimbatore,clothing,7,3524,UPI,2025-05-03,5,24668
+ORD1273,Customer 274,55,trichy,books,2,422,CASH,2025-04-14,1,844
+ORD1182,Customer 183,60,trichy,grocery,5,4058,CASH,2025-06-03,2,20290
+ORD1238,Customer 239,41,trichy,electronics,5,4785,CREDIT CARD,2025-04-05,2,23925
+ORD1225,Customer 226,40,chennai,grocery,5,3222,CASH,2025-01-19,3,16110
+ORD1195,Customer 196,36,salem,clothing,5,22960,CREDIT CARD,2025-06-08,5,114800
+ORD1140,Customer 141,60,chennai,clothing,7,426,CASH,2025-07-08,3,2982
+ORD1056,Customer 57,40,trichy,electronics,7,3749,CASH,2025-04-10,1,26243
+ORD1108,Customer 109,61,coimbatore,electronics,9,3015,CREDIT CARD,2025-05-03,2,27135
+ORD1024,Customer 25,54,madurai,grocery,4,2661.5,CASH,2025-08-10,5,10646
+ORD1033,Customer 34,25,trichy,clothing,6,126,NET BANKING,2025-05-08,4,756
+ORD1043,Customer 44,53,chennai,clothing,5,2236,CASH,2025-08-31,3,11180
+ORD1107,Customer 108,51,salem,clothing,4,1852,NET BANKING,2025-08-18,1,7408
+ORD1098,Customer 99,36,madurai,clothing,5,3447,NET BANKING,2025-06-20,5,17235
+ORD1198,Customer 199,51,trichy,grocery,8,16770,CREDIT CARD,2025-01-31,5,134160
+ORD1084,Customer 85,51,chennai,books,4,3652,NET BANKING,2025-08-27,3,14608
+ORD1291,Customer 292,42,trichy,electronics,5,2192,NET BANKING,2025-05-03,3,10960
+ORD1149,Customer 150,32,chennai,electronics,1,589,CASH,2025-08-19,1,589
+ORD1042,Customer 43,41,trichy,grocery,7,438,NET BANKING,2025-11-05,4,3066
+ORD1088,Customer 89,60,madurai,grocery,6,985,CASH,2025-09-11,2,5910
+ORD1178,Customer 179,20,salem,books,5,204,CASH,2025-02-20,3,1020
+ORD1101,Customer 102,25,salem,electronics,5,906,NET BANKING,2025-05-03,5,4530
+ORD1250,Customer 251,57,salem,clothing,5,1926,CASH,2025-05-30,3,9630
+ORD1186,Customer 187,43,madurai,grocery,8,22500,CASH,2025-02-23,4,180000
+ORD1255,Customer 256,59,salem,clothing,6,2075,NET BANKING,2025-07-29,4,12450
+ORD1243,Customer 244,61,madurai,books,8,1152,CASH,2025-08-17,3,9216
+ORD1049,Customer 50,46,chennai,clothing,3,2538,CREDIT CARD,2025-10-14,1,7614
+ORD1021,Customer 22,57,salem,grocery,2,2427,CASH,2025-06-05,5,4854
+ORD1157,Customer 158,35,coimbatore,books,2,3275,CREDIT CARD,2025-08-19,3,6550
+ORD1117,Customer 118,62,trichy,electronics,4,1460,CREDIT CARD,2025-11-19,3,5840
+ORD1091,Customer 92,59,madurai,clothing,3,3920,NET BANKING,2025-12-09,3,11760
+ORD1127,Customer 128,55,chennai,electronics,9,4244,CREDIT CARD,2025-10-20,5,38196
+ORD1167,Customer 168,35,chennai,electronics,4,3526,UPI,2025-10-07,1,14104
+ORD1046,Customer 47,37,chennai,grocery,3,1248,UPI,2025-08-05,3,3744
+ORD1132,Customer 133,42,chennai,clothing,9,2661.5,CASH,2025-03-03,5,23953.5
+ORD1096,Customer 97,18,madurai,clothing,4,4967,UPI,2025-06-20,1,19868
+ORD1259,Customer 260,59,salem,books,2,2032,CASH,2025-05-03,3,4064
+ORD1213,Customer 214,38,coimbatore,grocery,6,4048,UPI,2025-11-02,3,24288
+ORD1193,Customer 194,42,chennai,clothing,1,4674,CASH,2025-01-23,4,4674
+ORD1106,Customer 107,51,madurai,grocery,7,4629,CASH,2025-09-15,3,32403
+ORD1272,Customer 273,63,salem,books,9,4288,NET BANKING,2025-07-16,3,38592
+ORD1196,Customer 197,43,trichy,electronics,2,41370,UPI,2025-03-26,1,82740
+ORD1239,Customer 240,60,trichy,electronics,1,3178,CASH,2025-09-10,3,3178
+ORD1254,Customer 255,34,coimbatore,electronics,5,4181,CREDIT CARD,2025-03-20,2,20905
+ORD1194,Customer 195,37,madurai,grocery,6,4305,UPI,2025-04-10,3,25830
+ORD1246,Customer 247,38,trichy,clothing,7,3418,UPI,2025-09-10,3,23926
+ORD1039,Customer 40,40,trichy,grocery,4,3076,NET BANKING,2025-07-14,2,12304
+ORD1113,Customer 114,47,trichy,books,6,4893,CASH,2025-09-04,1,29358
+ORD1131,Customer 132,19,salem,electronics,1,4749,CASH,2025-07-10,1,4749
+ORD1025,Customer 26,32,salem,books,3,3464,CREDIT CARD,2025-07-10,5,10392
+ORD1211,Customer 212,37,salem,clothing,3,2661.5,UPI,2025-04-29,1,7984.5
+ORD1061,Customer 62,63,coimbatore,books,3,1266,UPI,2025-11-24,3,3798
+ORD1051,Customer 52,43,coimbatore,electronics,6,3167,UPI,2025-04-21,1,19002
+ORD1185,Customer 186,64,coimbatore,clothing,2,2661.5,CASH,2025-09-26,4,5323
+ORD1162,Customer 163,20,madurai,electronics,8,1259,CASH,2025-08-01,5,10072
+ORD1102,Customer 103,53,madurai,electronics,3,15580,CREDIT CARD,2025-03-29,2,46740
+ORD1011,Customer 12,31,trichy,books,2,4431,CASH,2025-08-28,1,8862
+ORD1017,Customer 18,22,madurai,grocery,8,3700,UPI,2025-10-06,2,29600
+ORD1275,Customer 276,29,coimbatore,books,1,1971,CREDIT CARD,2025-10-29,4,1971
+ORD1067,Customer 68,25,chennai,grocery,4,625,NET BANKING,2025-01-21,2,2500
+ORD1244,Customer 245,24,coimbatore,electronics,1,3675,CASH,2025-11-17,2,3675
+ORD1068,Customer 69,36,trichy,clothing,6,1537,NET BANKING,2025-06-27,1,9222
+ORD1184,Customer 185,23,coimbatore,grocery,3,2716,UPI,2025-08-21,3,8148
+ORD1234,Customer 235,37,madurai,books,2,1979,CASH,2025-04-14,3,3958
+ORD1256,Customer 257,47,chennai,books,4,14520,CASH,2025-11-11,2,58080
+ORD1241,Customer 242,32,chennai,electronics,1,1289,CASH,2025-09-19,3,1289
+ORD1174,Customer 175,48,chennai,books,4,1876,UPI,2025-05-18,5,7504
+ORD1219,Customer 220,38,coimbatore,grocery,4,4686,UPI,2025-12-02,2,18744
+ORD1090,Customer 91,60,chennai,books,2,1614,CASH,2025-10-07,3,3228
+ORD1089,Customer 90,41,madurai,books,6,1724,CASH,2025-07-30,3,10344
+ORD1257,Customer 258,25,chennai,grocery,4,1200,CASH,2025-04-27,1,4800
+ORD1161,Customer 162,20,chennai,books,9,4849,UPI,2025-01-19,4,43641
+ORD1270,Customer 271,25,salem,clothing,3,4492,UPI,2025-05-16,2,13476
+ORD1278,Customer 279,47,trichy,grocery,8,1190,UPI,2025-03-02,5,9520
+ORD1029,Unknown,55,coimbatore,electronics,7,3427,UPI,2025-06-09,1,23989
+ORD1006,Customer 7,63,trichy,books,1,880,UPI,2025-05-05,1,880
+ORD1298,Customer 299,56,coimbatore,clothing,9,2298,UPI,2025-11-13,5,20682
+ORD1139,Customer 140,55,salem,electronics,5,2629,UPI,2025-02-11,5,13145
+ORD1156,Customer 157,46,trichy,grocery,1,3614,NET BANKING,2025-08-05,2,3614
+ORD1181,Customer 182,26,chennai,books,2,3180,CASH,2025-11-26,1,6360
+ORD1251,Customer 252,38,salem,grocery,7,427,CASH,2025-08-08,5,2989
+ORD1037,Customer 38,25,madurai,electronics,1,614,UPI,2025-06-07,5,614
+ORD1224,Customer 225,64,trichy,books,4,1743,UPI,2025-03-23,4,6972
+ORD1281,Customer 282,50,madurai,grocery,7,3673,CASH,2025-08-14,4,25711
+ORD1071,Customer 72,61,salem,clothing,1,112,UPI,2025-10-04,2,112
+ORD1018,Customer 19,46,chennai,grocery,7,3295,NET BANKING,2025-01-06,5,23065
+ORD1262,Customer 263,44,trichy,clothing,3,1683,NET BANKING,2025-07-08,3,5049
+ORD1093,Customer 94,29,chennai,electronics,3,4447,CREDIT CARD,2025-01-05,5,13341
+ORD1166,Customer 167,41,chennai,books,6,1034,CREDIT CARD,2025-06-04,2,6204
+ORD1002,Customer 3,56,madurai,electronics,3,816,CASH,2025-07-05,2,2448
+ORD1095,Customer 96,49,coimbatore,electronics,3,4705,CREDIT CARD,2025-06-08,2,14115
+ORD1134,Customer 135,62,trichy,books,6,1893,CASH,2025-05-18,4,11358
+ORD1023,Customer 24,31,salem,grocery,4,357,CASH,2025-05-26,2,1428
+ORD1003,Customer 4,22,trichy,books,1,4541,CREDIT CARD,2025-03-29,3,4541
+ORD1055,Customer 56,48,trichy,electronics,3,2667,UPI,2025-11-02,4,8001
+ORD1123,Customer 124,47,madurai,books,4,144,CASH,2025-09-08,1,576
+ORD1013,Customer 14,64,chennai,grocery,3,2661.5,CASH,2025-02-17,2,7984.5
+ORD1261,Customer 262,26,trichy,clothing,4,2300,CASH,2025-08-18,4,9200
+ORD1075,Customer 76,25,chennai,electronics,2,49570,CREDIT CARD,2025-11-16,5,99140
+ORD1028,Customer 29,63,coimbatore,electronics,5,3924,NET BANKING,2025-09-08,4,19620
+ORD1083,Customer 84,25,trichy,books,6,1618,CREDIT CARD,2025-08-05,3,9708
+ORD1289,Customer 290,31,coimbatore,electronics,2,3291,NET BANKING,2025-05-03,3,6582
+ORD1026,Customer 27,21,trichy,books,1,1357,CASH,2025-09-25,5,1357
+ORD1285,Customer 286,29,coimbatore,grocery,5,4269,CASH,2025-05-03,3,21345
+ORD1045,Customer 46,58,madurai,clothing,4,21520,UPI,2025-04-30,4,86080
+ORD1197,Unknown,51,chennai,clothing,9,3271,CASH,2025-11-03,3,29439
+ORD1293,Customer 294,51,chennai,clothing,2,3022,CASH,2025-07-09,5,6044
+ORD1138,Customer 139,64,trichy,grocery,9,3339,CASH,2025-02-25,2,30051
+ORD1271,Customer 272,18,coimbatore,grocery,9,532,UPI,2025-05-03,2,4788
+ORD1085,Customer 86,19,coimbatore,clothing,1,4278,UPI,2025-05-30,2,4278
+ORD1222,Customer 223,46,madurai,clothing,4,2456,CREDIT CARD,2025-03-29,5,9824
+ORD1079,Customer 80,25,chennai,clothing,9,2721,NET BANKING,2025-02-07,1,24489
+ORD1074,Customer 75,33,coimbatore,electronics,2,470,UPI,2025-06-25,1,940
+ORD1040,Unknown,23,coimbatore,electronics,3,4009,CASH,2025-09-02,5,12027
+ORD1247,Customer 248,44,coimbatore,books,7,4415,CASH,2025-09-30,3,30905
+ORD1200,Customer 201,62,coimbatore,grocery,7,220,NET BANKING,2025-07-13,5,1540
+ORD1279,Customer 280,35,trichy,clothing,6,598,CREDIT CARD,2025-03-07,1,3588
+ORD1170,Customer 171,25,trichy,clothing,5,2132,CASH,2025-03-17,5,10660
+ORD1226,Customer 227,25,coimbatore,grocery,8,3859,CASH,2025-09-16,5,30872
+ORD1176,Customer 177,46,trichy,books,7,4102,CASH,2025-03-08,4,28714
+ORD1154,Customer 155,59,madurai,electronics,4,2385,UPI,2025-08-20,5,9540
+ORD1153,Customer 154,53,trichy,clothing,3,2807,CASH,2025-11-05,4,8421
+ORD1282,Customer 283,33,coimbatore,books,4,3827,CASH,2025-10-20,3,15308
+ORD1295,Customer 296,61,coimbatore,electronics,5,3881,CASH,2025-07-04,1,19405
+ORD1034,Customer 35,24,trichy,clothing,8,2340,CREDIT CARD,2025-08-19,5,18720
+ORD1212,Customer 213,18,chennai,electronics,5,4326,CREDIT CARD,2025-10-06,3,21630
+ORD1230,Customer 231,51,coimbatore,clothing,2,791,CASH,2025-09-03,4,1582
+ORD1087,Customer 88,56,trichy,grocery,3,681,CASH,2025-02-02,2,2043
+ORD1097,Customer 98,30,coimbatore,books,5,447,UPI,2025-05-03,1,2235
+ORD1114,Customer 115,58,coimbatore,clothing,2,3203,CREDIT CARD,2025-08-03,2,6406
+ORD1202,Customer 203,52,chennai,clothing,7,4449,CREDIT CARD,2025-06-14,1,31143
+ORD1227,Customer 228,49,trichy,clothing,5,3716,CREDIT CARD,2025-09-02,1,18580
+ORD1269,Customer 270,53,trichy,electronics,4,533,CREDIT CARD,2025-10-11,5,2132
+ORD1201,Customer 202,38,trichy,grocery,2,783,CREDIT CARD,2025-12-04,1,1566
+ORD1104,Customer 105,25,chennai,clothing,3,4034,CREDIT CARD,2025-04-30,4,12102
+ORD1242,Customer 243,29,trichy,grocery,9,48380,CREDIT CARD,2025-11-08,3,435420
+ORD1009,Customer 10,20,salem,electronics,8,4927,CREDIT CARD,2025-02-09,2,39416
+ORD1129,Customer 130,27,coimbatore,electronics,1,3240,CASH,2025-03-28,2,3240
+ORD1077,Customer 78,18,trichy,electronics,3,2661.5,NET BANKING,2025-09-21,1,7984.5
+ORD1152,Customer 153,18,coimbatore,grocery,3,4833,NET BANKING,2025-06-19,1,14499
+ORD1054,Customer 55,25,trichy,grocery,6,48020,UPI,2025-07-31,1,288120
+ORD1019,Customer 20,46,coimbatore,clothing,2,1543,UPI,2025-05-03,2,3086
+ORD1294,Customer 295,20,salem,grocery,9,3990,UPI,2025-05-30,3,35910
+ORD1151,Customer 152,29,trichy,grocery,5,4336,CASH,2025-01-23,5,21680
+ORD1001,Customer 2,50,coimbatore,electronics,3,2328,CASH,2025-01-06,3,6984
+ORD1253,Customer 254,23,chennai,clothing,6,2194,NET BANKING,2025-12-06,4,13164
+ORD1130,Customer 131,44,salem,electronics,8,4954,CREDIT CARD,2025-05-11,5,39632
+ORD1000,Customer 1,40,trichy,clothing,6,3632,UPI,2025-04-05,1,21792
+ORD1100,Customer 101,63,madurai,clothing,2,261,CREDIT CARD,2025-03-23,5,522
+ORD1171,Customer 172,25,madurai,clothing,4,2610,UPI,2025-06-20,4,10440
+ORD1223,Customer 224,37,trichy,clothing,9,2973,CREDIT CARD,2025-11-07,5,26757
+ORD1283,Customer 284,55,coimbatore,books,8,3127,NET BANKING,2025-06-26,2,25016
+ORD1143,Customer 144,56,salem,clothing,2,2661.5,UPI,2025-05-16,2,5323
+ORD1199,Customer 200,29,chennai,clothing,8,42810,CASH,2025-04-22,2,342480
+ORD1059,Customer 60,55,coimbatore,clothing,2,373,NET BANKING,2025-09-19,2,746
+ORD1148,Customer 149,61,coimbatore,books,6,2313,UPI,2025-06-01,4,13878
+ORD1012,Customer 13,57,trichy,books,6,1755,CREDIT CARD,2025-07-03,5,10530
+ORD1121,Customer 122,35,madurai,clothing,5,4428,CASH,2025-07-04,2,22140
+ORD1136,Customer 137,31,coimbatore,electronics,8,3998,UPI,2025-04-05,5,31984
+ORD1277,Customer 278,23,coimbatore,grocery,8,2656,NET BANKING,2025-04-09,2,21248
+ORD1057,Customer 58,55,madurai,electronics,9,3440,CASH,2025-11-07,2,30960
+ORD1122,Customer 123,25,coimbatore,electronics,8,2661.5,NET BANKING,2025-06-27,5,21292
+ORD1263,Customer 264,45,coimbatore,grocery,2,2994,CASH,2025-10-11,4,5988
+ORD1236,Customer 237,35,trichy,electronics,5,23700,UPI,2025-03-21,3,118500
+ORD1063,Customer 64,63,salem,electronics,6,4538,CASH,2025-01-07,3,27228
+ORD1290,Unknown,50,madurai,grocery,4,1958,CASH,2025-03-18,5,7832
+ORD1221,Customer 222,46,madurai,electronics,8,3111,UPI,2025-10-27,5,24888
+ORD1209,Customer 210,53,trichy,grocery,6,4959,CREDIT CARD,2025-03-01,5,29754
+ORD1124,Customer 125,24,coimbatore,clothing,7,773,CASH,2025-04-29,1,5411
+ORD1015,Customer 16,33,coimbatore,books,5,4218,CREDIT CARD,2025-09-18,1,21090
+ORD1284,Customer 285,25,trichy,clothing,2,2613,UPI,2025-08-11,4,5226
+ORD1010,Customer 11,23,salem,clothing,6,2661.5,UPI,2025-06-14,1,15969
+ORD1215,Customer 216,23,madurai,clothing,2,38160,CASH,2025-01-17,1,76320
+ORD1240,Customer 241,31,trichy,books,4,2661.5,CREDIT CARD,2025-06-15,1,10646
+ORD1169,Customer 170,25,trichy,clothing,3,2527,CASH,2025-10-31,3,7581
+ORD1036,Customer 37,59,madurai,electronics,1,3412,CASH,2025-03-25,2,3412
+ORD1248,Customer 249,31,chennai,books,8,1424,UPI,2025-05-22,4,11392
+ORD1004,Customer 5,40,coimbatore,clothing,6,2661.5,UPI,2025-04-20,2,15969
+ORD1266,Customer 267,48,chennai,books,9,127,UPI,2025-04-02,3,1143
+ORD1092,Customer 93,62,coimbatore,clothing,9,1480,CASH,2025-03-31,2,13320
+ORD1116,Customer 117,57,coimbatore,books,6,4334,CREDIT CARD,2025-01-05,3,26004
+ORD1058,Customer 59,41,coimbatore,books,4,4279,CASH,2025-12-01,2,17116
+ORD1022,Customer 23,25,salem,clothing,7,157,UPI,2025-06-09,2,1099
+ORD1081,Customer 82,52,salem,clothing,8,2706,NET BANKING,2025-04-30,4,21648
+ORD1052,Customer 53,55,trichy,grocery,7,1315,CASH,2025-12-02,2,9205
+ORD1292,Customer 293,27,chennai,clothing,4,17220,CASH,2025-11-01,1,68880
+ORD1229,Customer 230,48,chennai,electronics,4,1338,NET BANKING,2025-06-26,3,5352
+ORD1160,Customer 161,25,coimbatore,books,4,495,CASH,2025-10-05,5,1980
+ORD1072,Customer 73,44,madurai,grocery,5,3878,CASH,2025-05-08,5,19390
+ORD1177,Customer 178,25,coimbatore,books,7,1893,UPI,2025-05-03,2,13251
+ORD1020,Customer 21,41,trichy,electronics,5,2359,CREDIT CARD,2025-08-24,4,11795
+ORD1111,Customer 112,39,chennai,clothing,5,4337,CREDIT CARD,2025-05-15,3,21685
+ORD1035,Customer 36,31,madurai,electronics,1,1290,CASH,2025-04-28,5,1290
+ORD1070,Customer 71,30,trichy,books,1,2165,UPI,2025-04-24,2,2165
+ORD1207,Customer 208,32,coimbatore,electronics,5,1289,UPI,2025-08-25,1,6445
+ORD1220,Customer 221,42,coimbatore,books,5,1392,NET BANKING,2025-08-04,3,6960
+ORD1120,Customer 121,22,coimbatore,electronics,3,2661.5,CREDIT CARD,2025-07-04,2,7984.5
+ORD1216,Customer 217,26,trichy,clothing,3,4227,UPI,2025-05-14,5,12681
+ORD1268,Customer 269,63,coimbatore,electronics,4,1227,CASH,2025-06-11,3,4908
+ORD1188,Customer 189,20,coimbatore,books,8,1409,CASH,2025-10-18,2,11272
+ORD1288,Customer 289,41,salem,grocery,1,1157,CASH,2025-01-10,4,1157
+ORD1069,Customer 70,25,madurai,books,6,839,CASH,2025-11-21,5,5034
+ORD1180,Customer 181,29,madurai,grocery,1,606,UPI,2025-10-05,5,606
+ORD1150,Customer 151,26,trichy,books,9,1022,UPI,2025-03-17,3,9198
+ORD1233,Customer 234,46,trichy,electronics,4,3176,UPI,2025-08-24,2,12704
+ORD1252,Customer 253,57,chennai,grocery,5,113,UPI,2025-05-18,3,565
+ORD1297,Customer 298,22,coimbatore,electronics,6,4905,CREDIT CARD,2025-03-29,3,29430
+ORD1249,Customer 250,53,madurai,books,7,870,CREDIT CARD,2025-08-18,4,6090
+ORD1165,Customer 166,41,coimbatore,electronics,5,3446,CREDIT CARD,2025-09-29,3,17230
+ORD1126,Customer 127,36,trichy,electronics,2,4270,NET BANKING,2025-01-18,4,8540
+ORD1299,Customer 300,33,coimbatore,electronics,1,701,CREDIT CARD,2025-01-24,4,701
+ORD1218,Customer 219,39,trichy,clothing,2,2359,CASH,2025-05-03,3,4718
+ORD1064,Customer 65,42,trichy,clothing,6,2016,CREDIT CARD,2025-02-06,3,12096
+ORD1265,Customer 266,51,salem,electronics,3,158,UPI,2025-02-09,5,474
+ORD1214,Customer 215,25,salem,electronics,4,2496,UPI,2025-05-31,4,9984
+ORD1276,Customer 277,55,trichy,clothing,9,2838,UPI,2025-10-21,1,25542
+ORD1128,Customer 129,25,coimbatore,clothing,3,3160,NET BANKING,2025-10-25,5,9480
+ORD1082,Customer 83,21,trichy,clothing,5,3265,UPI,2025-08-31,3,16325
+ORD1264,Customer 265,38,trichy,grocery,3,3647,CREDIT CARD,2025-07-14,3,10941
+ORD1175,Customer 176,56,salem,grocery,7,2661.5,CREDIT CARD,2025-12-01,3,18630.5
+ORD1142,Customer 143,35,chennai,clothing,6,2067,CASH,2025-09-16,2,12402
+ORD1133,Customer 134,57,coimbatore,books,2,2847,CREDIT CARD,2025-02-20,3,5694
+ORD1172,Customer 173,52,coimbatore,electronics,2,1676,NET BANKING,2025-01-16,2,3352
+ORD1076,Customer 77,61,madurai,electronics,4,1455,CREDIT CARD,2025-08-15,5,5820
+ORD1032,Customer 33,32,coimbatore,books,9,27240,CREDIT CARD,2025-02-21,5,245160
+ORD1031,Customer 32,31,coimbatore,grocery,3,4334,CASH,2025-10-18,3,13002
+ORD1232,Customer 233,39,madurai,electronics,9,905,CREDIT CARD,2025-06-23,5,8145
+ORD1235,Customer 236,53,chennai,books,2,3620,NET BANKING,2025-03-04,2,7240
+ORD1187,Customer 188,25,coimbatore,electronics,6,4437,CREDIT CARD,2025-08-06,4,26622
+ORD1173,Customer 174,58,coimbatore,clothing,2,1755,NET BANKING,2025-03-30,2,3510
+ORD1286,Customer 287,30,trichy,books,1,888,UPI,2025-10-26,5,888
+ORD1038,Customer 39,40,salem,grocery,5,4951,CASH,2025-03-27,1,24755
+ORD1014,Customer 15,31,coimbatore,clothing,5,1028,UPI,2025-09-20,3,5140
+ORD1094,Customer 95,30,salem,clothing,2,38020,NET BANKING,2025-05-24,2,76040
+ORD1016,Unknown,57,chennai,clothing,3,598,CASH,2025-06-19,2,1794
+ORD1217,Customer 218,37,salem,books,8,262,CREDIT CARD,2025-08-19,3,2096
+ORD1078,Customer 79,21,madurai,clothing,1,2447,CREDIT CARD,2025-03-23,5,2447
+ORD1183,Customer 184,25,trichy,books,7,1139,CREDIT CARD,2025-09-14,2,7973
+ORD1267,Customer 268,54,salem,grocery,4,1456,CREDIT CARD,2025-03-31,3,5824
+ORD1190,Customer 191,62,coimbatore,grocery,9,2757,CASH,2025-03-08,3,24813
+ORD1007,Customer 8,42,salem,clothing,3,3409,CREDIT CARD,2025-02-21,5,10227
+ORD1109,Customer 110,47,salem,books,5,2101,CREDIT CARD,2025-07-09,2,10505
+ORD1135,Customer 136,55,chennai,grocery,3,758,CREDIT CARD,2025-08-17,1,2274
+ORD1245,Customer 246,38,madurai,electronics,8,325,UPI,2025-05-30,2,2600
+ORD1274,Customer 275,49,chennai,grocery,2,3182,CASH,2025-01-31,4,6364
+ORD1147,Customer 148,20,madurai,grocery,7,2602,CASH,2025-05-03,4,18214
+ORD1105,Customer 106,36,chennai,electronics,4,752,CASH,2025-05-20,4,3008
+ORD1258,Customer 259,60,salem,electronics,5,488,CREDIT CARD,2025-01-23,4,2440
+ORD1179,Customer 180,43,salem,clothing,6,1053,CASH,2025-08-03,4,6318
+ORD1164,Customer 165,22,salem,books,3,408,UPI,2025-03-30,4,1224
+ORD1110,Customer 111,63,salem,electronics,4,1809,CASH,2025-01-13,2,7236
+ORD1005,Customer 6,19,madurai,clothing,6,4578,CASH,2025-08-30,3,27468
+ORD1144,Customer 145,33,coimbatore,books,2,3224,UPI,2025-08-09,1,6448
+ORD1103,Customer 104,25,coimbatore,clothing,9,1111,CREDIT CARD,2025-06-27,3,9999
+ORD1210,Customer 211,63,madurai,electronics,7,4011,CREDIT CARD,2025-06-14,5,28077
+ORD1041,Customer 42,41,coimbatore,clothing,6,2661.5,CREDIT CARD,2025-11-05,1,15969
+ORD1137,Customer 138,35,trichy,clothing,7,2757,CASH,2025-08-30,2,19299
+ORD1146,Customer 147,23,chennai,electronics,4,3469,CASH,2025-08-11,3,13876
+ORD1125,Customer 126,49,madurai,books,9,3113,CASH,2025-05-26,1,28017
+ORD1086,Unknown,31,trichy,grocery,1,615,UPI,2025-01-23,4,615
+ORD1065,Customer 66,25,coimbatore,clothing,1,2625,CASH,2025-04-27,3,2625
+ORD1203,Customer 204,58,madurai,grocery,5,3986,CREDIT CARD,2025-07-27,2,19930
+ORD1205,Customer 206,58,coimbatore,books,6,49300,CASH,2025-03-24,4,295800
+ORD1044,Customer 45,29,trichy,clothing,2,2524,CASH,2025-07-01,2,5048
+ORD1027,Customer 28,39,coimbatore,grocery,2,2288,CASH,2025-03-30,1,4576
+ORD1080,Customer 81,27,coimbatore,books,6,3413,NET BANKING,2025-08-22,1,20478
+ORD1204,Customer 205,34,madurai,books,7,1563,NET BANKING,2025-08-06,5,10941
+ORD1208,Customer 209,51,coimbatore,clothing,3,4304,NET BANKING,2025-06-02,1,12912
+ORD1158,Customer 159,49,salem,grocery,7,2720,CREDIT CARD,2025-05-29,2,19040
+ORD1112,Customer 113,51,salem,electronics,8,1840,CASH,2025-05-30,5,14720
+ORD1231,Customer 232,40,madurai,clothing,6,2755,CREDIT CARD,2025-07-19,2,16530
+ORD1228,Customer 229,36,salem,books,7,4175,UPI,2025-07-02,2,29225
+ORD1008,Customer 9,31,chennai,clothing,6,292,CREDIT CARD,2025-07-24,3,1752
+ORD1073,Customer 74,42,salem,books,8,2723,NET BANKING,2025-11-26,4,21784
+ORD1118,Customer 119,34,salem,electronics,4,1770,UPI,2025-11-19,5,7080
+ORD1189,Customer 190,59,salem,books,1,31560,CREDIT CARD,2025-09-07,1,31560
+ORD1206,Customer 207,21,chennai,books,8,3318,CASH,2025-09-15,3,26544
