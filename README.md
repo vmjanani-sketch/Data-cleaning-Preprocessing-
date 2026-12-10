@@ -1,16 +1,19 @@
-# Data Cleaning and Preprocessing using Python
+# Data Analytics using Python
 
 ## Project Overview
-This is my first Data Analytics project, focused on data cleaning and preprocessing using Python and Pandas.
 
-The project uses an AI-generated retail sales dataset to practice preparing raw data for analysis.
+This is my Data Analytics learning project using Python and Pandas.
+
+The project uses an AI-generated retail sales dataset to practise data cleaning, preprocessing, and exploratory data analysis.
 
 ## Dataset Description
+
 - **Rows:** 300
 - **Columns:** 11
 - **Dataset type:** AI-generated retail sales data
 
 ### Dataset Columns
+
 - Order ID
 - Customer Name
 - Age
@@ -24,12 +27,16 @@ The project uses an AI-generated retail sales dataset to practice preparing raw 
 - Total Revenue
 
 ## Tools and Technologies
+
 - Python
 - Pandas
+- NumPy
 - Jupyter Notebook
 
-## Data Cleaning and Preprocessing
-The project includes:
+## Task 1: Data Cleaning and Preprocessing
+
+This task includes:
+
 - Exploring the dataset
 - Checking dataset dimensions and column information
 - Identifying missing values
@@ -37,16 +44,33 @@ The project includes:
 - Preparing the cleaned dataset
 - Validating the final dataset
 
+## Task 2: Exploratory Data Analysis (EDA)
+
+This task includes:
+
+- Dataset exploration and descriptive statistics
+- Age, Quantity and Revenue analysis
+- Category-wise and City-wise revenue analysis
+- Payment method analysis
+- Outlier detection using IQR method
+- Correlation analysis
+- Identifying business insights
+
 ## Project Files
-- `dataset.ipynb` – Jupyter Notebook containing the Python code and workflow.
-- `cleaned_dataset.csv` – Cleaned dataset exported as a CSV file.
 
-## Final Output
-The cleaned dataset contains **300 rows and 11 columns** and is saved as `cleaned_dataset.csv`.
+- `dataset.ipynb` – Task 1: Data Cleaning and Preprocessing.
+- `Task_2_EDA.ipynb` – Task 2: Exploratory Data Analysis.
+- `cleaned_dataset.csv` – Cleaned dataset used for analysis.
 
-## Learning Outcome
-Through this project, I practised using Python and Pandas for data cleaning and preprocessing.
+## Final Outcome
+
+- Successfully cleaned and prepared a dataset containing 300 rows and 11 columns.
+- Performed exploratory data analysis to identify patterns, trends and business insights.
+
+## Learning Outcomes
+
+Through this project, I practised Python, Pandas and NumPy for data cleaning, preprocessing and exploratory data analysis.
 
 ---
 
-**Created as my first Data Analytics project.**
+**Created as part of my Data Analytics learning journey.**
