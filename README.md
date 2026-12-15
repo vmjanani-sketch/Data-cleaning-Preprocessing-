@@ -56,16 +56,31 @@ This task includes:
 - Correlation analysis
 - Identifying business insights
 
+## Task 3: Data Visualization
+
+This task includes:
+
+- Creating five meaningful visualizations using Matplotlib.
+- Customizing charts with suitable colours, labels, titles and legends.
+- Presenting important insights from the visualizations.
+
+### Tableau Public Dashboard
+
+[View Interactive Dashboard](https://public.tableau.com/views/SalesAnalyticsDashboard_17972958606320/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) 
+
 ## Project Files
 
 - `dataset.ipynb` – Task 1: Data Cleaning and Preprocessing.
 - `Task_2_EDA.ipynb` – Task 2: Exploratory Data Analysis.
+- `Task_3_Data_Visualization.ipynb` – Task 3: Data Visualization.
 - `cleaned_dataset.csv` – Cleaned dataset used for analysis.
 
 ## Final Outcome
 
 - Successfully cleaned and prepared a dataset containing 300 rows and 11 columns.
 - Performed exploratory data analysis to identify patterns, trends and business insights.
+- Created and customized five visualizations to present important data insights.
+- Created an interactive dashboard using Tableau Public.
 
 ## Learning Outcomes
 
